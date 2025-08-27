@@ -29,6 +29,7 @@ double augmentAndTakeExpectation(NumericVector &x, NumericMatrix &dataset, Numer
   return is_weak_inequality ? augmentExpectationWeakComparison(x, tree, to_explain, leaf_data) : augmentExpectationStrictComparison(x, tree, to_explain, leaf_data);
 }
 
+//' @export
 // [[Rcpp::export]]
 XPtr<LeafData> augmentTree(NumericMatrix &tree, NumericMatrix &dataset, bool is_weak_inequality)
 {
@@ -37,6 +38,7 @@ XPtr<LeafData> augmentTree(NumericMatrix &tree, NumericMatrix &dataset, bool is_
   return ptr;
 }
 
+//' @export
 // [[Rcpp::export]]
 double augmentExpectation(NumericVector &x, NumericMatrix &tree, NumericVector &to_explain, SEXP leaf_data_ptr, bool is_weak_inequality)
 {

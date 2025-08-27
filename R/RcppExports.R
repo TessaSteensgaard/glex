@@ -5,10 +5,12 @@ augmentAndTakeExpectation <- function(x, dataset, tree, to_explain, is_weak_ineq
     .Call(`_glex_augmentAndTakeExpectation`, x, dataset, tree, to_explain, is_weak_inequality)
 }
 
+#' @export
 augmentTree <- function(tree, dataset, is_weak_inequality) {
     .Call(`_glex_augmentTree`, tree, dataset, is_weak_inequality)
 }
 
+#' @export
 augmentExpectation <- function(x, tree, to_explain, leaf_data_ptr, is_weak_inequality) {
     .Call(`_glex_augmentExpectation`, x, tree, to_explain, leaf_data_ptr, is_weak_inequality)
 }
